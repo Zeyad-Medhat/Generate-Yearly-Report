@@ -1,0 +1,14 @@
+﻿{
+  "Name": "2024",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "uWv6LVLtPkGmOjJPDTeNpQ",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/uWv6LVLtPkGmOjJPDTeNpQ",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/7BalQbC5BU6JMX29Ftg92A",
+  "Created": "2025-11-09T22:04:20.1468693Z",
+  "Updated": "2025-11-09T22:04:20.1468693Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

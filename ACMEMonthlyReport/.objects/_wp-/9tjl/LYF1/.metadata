@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Download Monthly Repor",
+  "Type": "Screen",
+  "Id": "LYF1Z4FL7UiLBm8dDJAmZw",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/LYF1Z4FL7UiLBm8dDJAmZw",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/9tjlKhIOCUeeLvsDr20dTQ",
+  "Created": "2025-11-09T14:42:25.0480345Z",
+  "Updated": "2025-11-09T14:42:25.0480345Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

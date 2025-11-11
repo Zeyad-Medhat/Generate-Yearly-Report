@@ -1,0 +1,14 @@
+﻿{
+  "Name": "---",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Aiwa97H7IU-S_UaH7HO7hA",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/Aiwa97H7IU-S_UaH7HO7hA",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/mbhLOel3K0OwU0AJiKJKbg",
+  "Created": "2025-11-09T23:23:34.8902077Z",
+  "Updated": "2025-11-09T23:23:34.8902077Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

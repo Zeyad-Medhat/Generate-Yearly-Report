@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Report was uploaded - c…",
+  "Type": "Element",
+  "Id": "rAZBt8VQw0eF_giMq3G7jQ",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/rAZBt8VQw0eF_giMq3G7jQ",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/7BalQbC5BU6JMX29Ftg92A",
+  "Created": "2025-11-09T22:22:33.76028Z",
+  "Updated": "2025-11-09T22:22:33.76028Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

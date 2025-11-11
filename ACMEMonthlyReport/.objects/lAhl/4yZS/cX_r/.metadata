@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Upload Yearly Report(1)",
+  "Type": "Screen",
+  "Id": "cX_rNDEJAEyqPWv8dzf6jg",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/cX_rNDEJAEyqPWv8dzf6jg",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/4yZSNo3J-kW1G-4Ajdh_iw",
+  "Created": "2025-11-09T22:24:56.0374477Z",
+  "Updated": "2025-11-09T22:24:56.0374477Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

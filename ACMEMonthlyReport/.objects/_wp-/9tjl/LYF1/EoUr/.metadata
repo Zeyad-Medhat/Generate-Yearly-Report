@@ -1,0 +1,14 @@
+﻿{
+  "Name": "September",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "EoUrZAnJg0KHOUKCYfXuMg",
+  "Reference": "EqYD80XBPEibfm6HUSOv0A/EoUrZAnJg0KHOUKCYfXuMg",
+  "ParentRef": "EqYD80XBPEibfm6HUSOv0A/LYF1Z4FL7UiLBm8dDJAmZw",
+  "Created": "2025-11-09T15:00:56.4782714Z",
+  "Updated": "2025-11-09T15:00:56.4782714Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
